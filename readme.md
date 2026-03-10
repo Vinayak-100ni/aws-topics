@@ -69,3 +69,9 @@
 * TCP/IP fundamentals
 
   * Subnett
+ 
+    📡 Telecom / ISP Domain
+
+BSS/OSS platforms
+DOCSIS, PON, last-mile access
+Subscriber network management
