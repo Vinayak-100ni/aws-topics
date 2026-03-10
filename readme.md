@@ -1,54 +1,71 @@
-🌐 AWS Cloud (Most Critical)
-Core Services to master:
+# Cloud, Infrastructure & Networking Skills Roadmap
 
-VPC design (subnets, route tables, IGW, NAT)
-EC2, IAM, Route 53, CloudWatch, CloudTrail
-Security Groups & Network ACLs
-AWS Direct Connect, Transit Gateway, Site-to-Site VPN
-Multi-AZ architecture & disaster recovery
+## 🌐 AWS Cloud (Most Critical)
 
+### Core Services to Master
 
-🏗️ Infrastructure as Code
+* **VPC Design**
 
-Terraform (primary focus) — modules, state management, reusable patterns
-CI/CD pipelines — GitHub Actions, GitLab CI, Jenkins
-Ansible/Puppet/Chef basics
+  * Subnets
+  * Route Tables
+  * Internet Gateway (IGW)
+  * NAT Gateway
 
+* **Compute & Core Services**
 
-🔌 Networking / ISP-Grade
+  * EC2
+  * IAM
+  * Route 53
+  * CloudWatch
+  * CloudTrail
 
-BGP routing (deep level — ISP context)
-DHCP & DNS management at scale
-TCP/IP fundamentals — subnetting, VLANs, QoS, routing
-CGNAT, centralized egress
-Cisco / Juniper / Arista router configuration
-FTTH, PON, OLT/ONT, backhaul architectures
+* **Networking & Security**
 
+  * Security Groups
+  * Network ACLs
 
-💻 IT Infrastructure
+* **Hybrid & Enterprise Connectivity**
 
-Windows Server & Active Directory / Azure Entra ID
-Linux administration (Ubuntu, RHEL, Amazon Linux)
-VMware / Hyper-V virtualization
-VM-to-EC2 migration
-VPN technologies (Fortinet, OpenVPN)
-SSO, MFA, SAML, OIDC identity management
+  * AWS Direct Connect
+  * Transit Gateway
+  * Site-to-Site VPN
 
+* **Architecture**
 
-📡 Telecom / ISP Domain
+  * Multi-AZ architecture
+  * Disaster recovery strategies
 
-BSS/OSS platforms
-DOCSIS, PON, last-mile access
-Subscriber network management
+---
 
+## 🏗️ Infrastructure as Code
 
-⚙️ Scripting & Automation
+### Primary Tools
 
-Python, Bash, PowerShell
-Docker basics, Kubernetes/EKS/ECS awareness
+* **Terraform**
 
+  * Modules
+  * State management
+  * Reusable infrastructure patterns
 
-🎯 Certifications to Highlight (if you have them)
+### CI/CD Pipelines
 
-AWS Solutions Architect / Advanced Networking
-Cisco CCNP/CCIE or Juniper JNCIS/JNCIE
+* GitHub Actions
+* GitLab CI
+* Jenkins
+
+### Configuration Management
+
+* Ansible (basics)
+* Puppet (basics)
+* Chef (basics)
+
+---
+
+## 🔌 Networking / ISP-Grade
+
+### Routing & Network Design
+
+* **BGP routing (deep level — ISP context)**
+* TCP/IP fundamentals
+
+  * Subnett
